@@ -1,1 +1,1 @@
-# Salone-Scheduler
+# Salon-Scheduler
